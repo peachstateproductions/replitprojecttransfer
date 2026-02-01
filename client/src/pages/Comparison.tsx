@@ -1,149 +1,115 @@
 import { Link } from "wouter";
-import { ArrowRight, Check, X } from "lucide-react";
-import { motion } from "framer-motion";
+import { Check, X } from "lucide-react";
 
 export default function Comparison() {
   return (
     <div className="flex flex-col min-h-screen bg-background">
-      {/* Hero */}
-      <section className="py-24 md:py-32">
-        <div className="container max-w-4xl mx-auto px-4 md:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-center"
-          >
-            <span className="text-sm font-semibold tracking-widest text-primary uppercase mb-6 block">
-              Before vs After
-            </span>
-            <h1 className="text-4xl md:text-6xl font-serif leading-[1.1] mb-8">
+      <section className="py-20 md:py-28">
+        <div className="container max-w-7xl mx-auto px-4 md:px-8">
+          <div className="text-center mb-16">
+            <span className="text-sm font-medium tracking-widest text-primary uppercase mb-4 block">Before vs After</span>
+            <h1 className="text-4xl md:text-5xl font-serif font-medium leading-tight">
               The Impact of Strategy
             </h1>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Two approaches. Two entirely different outcomes. 
-              The difference isn't effort—it's architecture.
-            </p>
-          </motion.div>
-        </div>
-      </section>
+          </div>
 
-      {/* Divider */}
-      <div className="w-full h-px bg-primary/20" />
-
-      {/* Comparison Grid */}
-      <section className="py-20 md:py-28 bg-tonal">
-        <div className="container max-w-6xl mx-auto px-4 md:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 border border-border rounded-sm overflow-hidden">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-0 border border-border rounded-lg overflow-hidden shadow-sm">
             {/* The Old Way */}
-            <div className="bg-background p-10 md:p-14 border-b lg:border-b-0 lg:border-r border-border">
-              <h3 className="text-3xl font-serif mb-2 text-muted-foreground">Typical Approach</h3>
-              <p className="text-sm uppercase tracking-wider text-muted-foreground mb-10">"Feeding the Beast"</p>
+            <div className="bg-secondary/20 p-8 md:p-12 border-b md:border-b-0 md:border-r border-border">
+              <h3 className="text-2xl font-serif font-bold mb-2 text-muted-foreground">Typical Approach</h3>
+              <p className="text-sm uppercase tracking-wider text-muted-foreground mb-8">"Feeding the Beast"</p>
               
-              <ul className="space-y-8">
-                <li className="flex gap-5">
-                  <div className="w-8 h-8 rounded-sm bg-destructive/10 text-destructive flex items-center justify-center shrink-0 mt-0.5">
-                    <X className="w-5 h-5" />
+              <ul className="space-y-6">
+                <li className="flex gap-4">
+                  <div className="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <X className="w-4 h-4" />
                   </div>
                   <div>
-                    <strong className="block text-lg text-foreground mb-2">Reactive Content</strong>
-                    <p className="text-muted-foreground leading-relaxed">Posting because "we haven't posted in a while."</p>
+                    <strong className="block text-foreground mb-1">Reactive Content</strong>
+                    <p className="text-muted-foreground text-sm">Posting because "we haven't posted in a while."</p>
                   </div>
                 </li>
-                <li className="flex gap-5">
-                  <div className="w-8 h-8 rounded-sm bg-destructive/10 text-destructive flex items-center justify-center shrink-0 mt-0.5">
-                    <X className="w-5 h-5" />
+                <li className="flex gap-4">
+                  <div className="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <X className="w-4 h-4" />
                   </div>
                   <div>
-                    <strong className="block text-lg text-foreground mb-2">Generic Messaging</strong>
-                    <p className="text-muted-foreground leading-relaxed">Using buzzwords like "innovative," "solutions," and "robust" that mean nothing.</p>
+                    <strong className="block text-foreground mb-1">Generic Messaging</strong>
+                    <p className="text-muted-foreground text-sm">Using buzzwords like "innovative," "solutions," and "robust" that mean nothing.</p>
                   </div>
                 </li>
-                <li className="flex gap-5">
-                  <div className="w-8 h-8 rounded-sm bg-destructive/10 text-destructive flex items-center justify-center shrink-0 mt-0.5">
-                    <X className="w-5 h-5" />
+                <li className="flex gap-4">
+                  <div className="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <X className="w-4 h-4" />
                   </div>
                   <div>
-                    <strong className="block text-lg text-foreground mb-2">Siloed Efforts</strong>
-                    <p className="text-muted-foreground leading-relaxed">Ads don't match the landing page. Sales deck tells a different story.</p>
+                    <strong className="block text-foreground mb-1">Siloed Efforts</strong>
+                    <p className="text-muted-foreground text-sm">Ads don't match the landing page. Sales deck tells a different story.</p>
                   </div>
                 </li>
-                <li className="flex gap-5">
-                  <div className="w-8 h-8 rounded-sm bg-destructive/10 text-destructive flex items-center justify-center shrink-0 mt-0.5">
-                    <X className="w-5 h-5" />
+                 <li className="flex gap-4">
+                  <div className="w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <X className="w-4 h-4" />
                   </div>
                   <div>
-                    <strong className="block text-lg text-foreground mb-2">Vanity Metrics</strong>
-                    <p className="text-muted-foreground leading-relaxed">Celebrating "likes" while pipeline revenue stagnates.</p>
+                    <strong className="block text-foreground mb-1">Vanity Metrics</strong>
+                    <p className="text-muted-foreground text-sm">Celebrating "likes" while pipeline revenue stagnates.</p>
                   </div>
                 </li>
               </ul>
             </div>
 
             {/* The New Way */}
-            <div className="bg-primary p-10 md:p-14">
-              <h3 className="text-3xl font-serif mb-2 text-primary-foreground">Strategic Approach</h3>
-              <p className="text-sm uppercase tracking-wider text-primary-foreground/70 mb-10">"Revenue-Driven System"</p>
+            <div className="bg-white p-8 md:p-12">
+              <h3 className="text-2xl font-serif font-bold mb-2 text-primary">Strategic Approach</h3>
+              <p className="text-sm uppercase tracking-wider text-primary mb-8">"Revenue-Driven System"</p>
               
-              <ul className="space-y-8">
-                <li className="flex gap-5">
-                  <div className="w-8 h-8 rounded-sm bg-primary-foreground/20 text-primary-foreground flex items-center justify-center shrink-0 mt-0.5">
-                    <Check className="w-5 h-5" />
+              <ul className="space-y-6">
+                <li className="flex gap-4">
+                  <div className="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                    <Check className="w-4 h-4" />
                   </div>
                   <div>
-                    <strong className="block text-lg text-primary-foreground mb-2">Intentional Campaigns</strong>
-                    <p className="text-primary-foreground/80 leading-relaxed">Every piece of content maps to a specific buyer stage and objection.</p>
+                    <strong className="block text-foreground mb-1">Intentional Campaigns</strong>
+                    <p className="text-muted-foreground text-sm">Every piece of content maps to a specific buyer stage and objection.</p>
                   </div>
                 </li>
-                <li className="flex gap-5">
-                  <div className="w-8 h-8 rounded-sm bg-primary-foreground/20 text-primary-foreground flex items-center justify-center shrink-0 mt-0.5">
-                    <Check className="w-5 h-5" />
+                <li className="flex gap-4">
+                  <div className="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                    <Check className="w-4 h-4" />
                   </div>
                   <div>
-                    <strong className="block text-lg text-primary-foreground mb-2">Sharp Positioning</strong>
-                    <p className="text-primary-foreground/80 leading-relaxed">Courageous messaging that polarizes the market and attracts the right fit.</p>
+                    <strong className="block text-foreground mb-1">Sharp Positioning</strong>
+                    <p className="text-muted-foreground text-sm">Courageous messaging that polarizes the market and attracts the right fit.</p>
                   </div>
                 </li>
-                <li className="flex gap-5">
-                  <div className="w-8 h-8 rounded-sm bg-primary-foreground/20 text-primary-foreground flex items-center justify-center shrink-0 mt-0.5">
-                    <Check className="w-5 h-5" />
+                <li className="flex gap-4">
+                  <div className="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                    <Check className="w-4 h-4" />
                   </div>
                   <div>
-                    <strong className="block text-lg text-primary-foreground mb-2">Unified Narrative</strong>
-                    <p className="text-primary-foreground/80 leading-relaxed">The brand speaks with one voice across every touchpoint.</p>
+                    <strong className="block text-foreground mb-1">Unified Narrative</strong>
+                    <p className="text-muted-foreground text-sm">The brand speaks with one voice across every touchpoint.</p>
                   </div>
                 </li>
-                <li className="flex gap-5">
-                  <div className="w-8 h-8 rounded-sm bg-primary-foreground/20 text-primary-foreground flex items-center justify-center shrink-0 mt-0.5">
-                    <Check className="w-5 h-5" />
+                 <li className="flex gap-4">
+                  <div className="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                    <Check className="w-4 h-4" />
                   </div>
                   <div>
-                    <strong className="block text-lg text-primary-foreground mb-2">Business Outcomes</strong>
-                    <p className="text-primary-foreground/80 leading-relaxed">Marketing measured by qualified leads, velocity, and close rate.</p>
+                    <strong className="block text-foreground mb-1">Business Outcomes</strong>
+                    <p className="text-muted-foreground text-sm">Marketing measured by qualified leads, velocity, and close rate.</p>
                   </div>
                 </li>
               </ul>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* Divider */}
-      <div className="w-full h-px bg-primary/20" />
-
-      {/* CTA */}
-      <section className="py-20 md:py-28 bg-background">
-        <div className="container max-w-4xl mx-auto px-4 md:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-serif mb-8">
-            Ready to see what strategic looks like in practice?
-          </h2>
-          <Link 
-            href="/work" 
-            className="inline-flex h-14 items-center justify-center rounded-sm bg-primary px-10 text-base font-semibold text-primary-foreground shadow transition-colors hover:bg-primary/90"
-            data-testid="link-see-examples"
-          >
-            View Case Studies <ArrowRight className="ml-2 w-5 h-5" />
-          </Link>
+          <div className="mt-16 text-center">
+            <Link href="/work" className="inline-flex h-12 items-center justify-center rounded-sm bg-primary px-8 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90">
+              See Real World Examples
+            </Link>
+          </div>
         </div>
       </section>
     </div>
